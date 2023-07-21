@@ -9,3 +9,7 @@ The weathered version gives you 15 seconds of levitation.
 And the oxidized version gives you 15 seconds of levitation 2.
 
 You can wax the block with a honeycomb to keep it from oxidizing like a normal copper block.
+------------------------------------------------------------------
+Another functional block is the **Lined Copper Lamp**
+
+When a redstone signal activates near the block, it emits light similar to the redstone lamp.
