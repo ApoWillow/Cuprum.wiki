@@ -10,6 +10,7 @@ And the oxidized version gives you 15 seconds of levitation 2.
 
 You can wax the block with a honeycomb to keep it from oxidizing like a normal copper block.
 ------------------------------------------------------------------
-Another functional block is the **Lined Copper Lamp**
+Another functional block is the **Copper Lamp**
 
-When a redstone signal activates near the block, it emits light similar to the redstone lamp.
+When a redstone signal activates near the block, it emits light similar to the redstone lamp. There are also another version of the Copper Lamp which has
+multiple lines on it named the "Lined Copper Lamp", similar to a target block, works the same as a normal Copper Lamp.
