@@ -1,0 +1,3 @@
+We added many types of copper building blocks and it'd be a shame if you accidentally crafted the one you didn't want or you changed your mind and you want to craft a different type of building block but you used all your copper, well we got you covered because you can switch through any kind of copper building block inside the stonecutter, you just need to have at least one copper block or a copper decorative block and you can switch to any building block you want.
+
+This even works with slabs and stairs!
